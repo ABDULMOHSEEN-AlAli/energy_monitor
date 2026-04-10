@@ -8,7 +8,7 @@ All constants, thresholds, formatting templates, and paths are defined here.
 INTERVAL_MINUTES = 5
 # Source: Spec section 6; reading interval in minutes.
 
-LOG_FILE = "/home/pi/energy_log.txt"
+LOG_FILE = "/home/pi/projects/energy_monitor/energy_log.txt"
 # Source: Spec section 6; persistent append-only log file path.
 
 ALERT_THRESHOLD_WATTS = 9.0
